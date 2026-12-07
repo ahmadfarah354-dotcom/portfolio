@@ -185,8 +185,8 @@ bdi{unicode-bidi:isolate}
 .xp-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:28px clamp(24px,4vw,64px);padding-block:clamp(40px,5vw,72px);border-bottom:1px solid var(--line)}
 .xp-num{font:300 clamp(56px,7vw,120px)/.9 "Manrope",sans-serif;color:transparent;-webkit-text-stroke:1px rgba(255,255,255,.6);letter-spacing:-.04em;transition:color .5s var(--ease)}
 .xp-row:hover .xp-num{color:var(--fg)}
-.xp-row h3{font-size:clamp(36px,4.6vw,76px)}
-:root[lang="ar"] .xp-row h3{font-size:clamp(30px,3.6vw,54px)}
+.xp-row h2,.xp-row h3{font-size:clamp(36px,4.6vw,76px)}
+:root[lang="ar"] .xp-row h2,:root[lang="ar"] .xp-row h3{font-size:clamp(30px,3.6vw,54px)}
 .xp-intro{margin-top:18px;max-width:34em;color:var(--soft);font-size:clamp(17px,1.25vw,19px)}
 .xp-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:clamp(24px,3vw,48px);margin-top:clamp(28px,3vw,40px);border-top:1px solid var(--line)}
 .xp-list li{display:flex;gap:16px;padding:14px 0;border-bottom:1px solid var(--line);font-size:16px}
