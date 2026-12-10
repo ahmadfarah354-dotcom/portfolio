@@ -7,7 +7,7 @@ title_tag: "Google Business Profile for Restaurants in Jordan: 2026 Guide"
 meta_description: "A practical guide for Amman restaurants: category, menu, photos, reviews and Google's new Ask button, with real results: +76% menu views, +17.7% directions."
 h1: "Google Business Profile for Restaurants in Jordan: A Practical Guide from Inside an Amman Restaurant"
 date_published: 2026-12-08
-date_modified: 2026-12-08
+date_modified: 2026-12-11
 author: Ahmad Abu Farah
 og_image: /img/blog/gbp-directions-restaurant-amman.webp
 excerpt: "What gets a restaurant in Amman seen on Google Maps, what changed in 2026, and real numbers from a restaurant I work in."
@@ -144,7 +144,7 @@ No. Google states there is no way to request or pay for a better local ranking. 
 
 ### Do I need a website if I have a Google profile?
 
-Yes, especially now. The Ask button in Maps builds its answers from your website as well as your profile and reviews. A simple site with a text menu, hours and clear details is enough, and it beats linking your profile to Instagram.
+Yes, especially now. The Ask button in Maps builds its answers from your website as well as your profile and reviews. A simple site with a text menu, hours and clear details is enough, and it beats linking your profile to Instagram. If your site doesn't show up on Google yet, here's [why your website isn't showing up on Google and how to fix it](/blog/why-is-my-website-not-showing-on-google/).
 
 ### How long until I see results?
 
