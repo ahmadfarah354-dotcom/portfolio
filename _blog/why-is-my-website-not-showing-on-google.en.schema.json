@@ -1,0 +1,115 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": "https://abufarah.com/blog/why-is-my-website-not-showing-on-google/#article",
+      "mainEntityOfPage": {
+        "@id": "https://abufarah.com/blog/why-is-my-website-not-showing-on-google/"
+      },
+      "url": "https://abufarah.com/blog/why-is-my-website-not-showing-on-google/",
+      "headline": "Why Is My Website Not Showing Up on Google? (And How to Fix It)",
+      "description": "Website not showing up on Google? Find out in minutes if it's a discovery, indexing or ranking problem, and fix it with a simple 5-step plan.",
+      "inLanguage": "en",
+      "image": [
+        "https://abufarah.com/img/blog/search-console-page-indexing-abufarah.webp",
+        "https://abufarah.com/img/blog/google-site-search-abufarah.webp"
+      ],
+      "datePublished": "2026-12-11",
+      "dateModified": "2026-12-11",
+      "author": {
+        "@id": "https://abufarah.com/#ahmad-farah"
+      },
+      "publisher": {
+        "@id": "https://abufarah.com/#ahmad-farah"
+      },
+      "about": [
+        {
+          "@type": "Thing",
+          "name": "Search engine indexing"
+        },
+        {
+          "@type": "SoftwareApplication",
+          "name": "Google Search Console",
+          "applicationCategory": "WebApplication"
+        }
+      ],
+      "citation": [
+        "https://support.google.com/webmasters/answer/7474347",
+        "https://developers.google.com/search/docs/fundamentals/get-on-google",
+        "https://developers.google.com/search/help/crawling-index-faq"
+      ]
+    },
+    {
+      "@type": "Person",
+      "@id": "https://abufarah.com/#ahmad-farah",
+      "name": "Ahmad Abu Farah",
+      "alternateName": "أحمد أبو فرح",
+      "url": "https://abufarah.com/about/",
+      "jobTitle": "SEO & GEO Specialist",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Amman",
+        "addressCountry": "JO"
+      },
+      "sameAs": [
+        "https://www.linkedin.com/in/ahmad-abu-farah-826202282"
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://abufarah.com/blog/why-is-my-website-not-showing-on-google/#faq",
+      "inLanguage": "en",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How long does it take for a new website to show up on Google?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Anywhere from a day or two to a few weeks, according to Google. There's no guaranteed date."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does a sitemap guarantee indexing?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. It helps Google find your pages, and that's all."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why does my site only show up when I search its name?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Because it's indexed but doesn't rank yet for broader searches. See reason 3."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://abufarah.com/blog/why-is-my-website-not-showing-on-google/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://abufarah.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://abufarah.com/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Why Is My Website Not Showing Up on Google? (And How to Fix It)",
+          "item": "https://abufarah.com/blog/why-is-my-website-not-showing-on-google/"
+        }
+      ]
+    }
+  ]
+}

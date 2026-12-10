@@ -81,6 +81,7 @@ LINK = re.compile(r"(!?)\[([^\]]*)\]\(([^)\s]+)\)")
 def text_inline(s, lang):
     s = esc(s)
     s = re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", s)
+    s = re.sub(r"`([^`]+)`", r'<code dir="ltr">\1</code>', s)
     if lang == "ar":  # keep a leading +/- on the number's side in RTL text
         s = re.sub(r"(?<![\w.])([+\-−]\d[\d.,]*%?)", r'<bdi dir="ltr">\1</bdi>', s)
     return s
@@ -131,8 +132,14 @@ def md_to_html(md, lang):
         m = re.match(r"^!\[([^\]]*)\]\(([^)\s]+)\)$", st)
         if m:
             flush(); alt, src = m.groups(); w, h = img_size(src)
-            out.append(f'<figure class="post-img"><img src="{esc(src)}" alt="{esc(alt)}" width="{w}" height="{h}" loading="lazy" decoding="async"></figure>')
-            i += 1; continue
+            i += 1; j = i
+            while j < len(lines) and not lines[j].strip(): j += 1
+            cap = ""
+            if j < len(lines) and re.fullmatch(r"\*[^*\s].*[^*\s]\*", lines[j].strip()):
+                cap = f"<figcaption>{inline(lines[j].strip()[1:-1], lang)}</figcaption>"; i = j + 1
+            cls = "post-img wide" if w > h else "post-img"
+            out.append(f'<figure class="{cls}"><img src="{esc(src)}" alt="{esc(alt)}" width="{w}" height="{h}" loading="lazy" decoding="async">{cap}</figure>')
+            continue
         if st.startswith("|"):
             flush(); rows = []
             while i < len(lines) and lines[i].strip().startswith("|"):
@@ -230,7 +237,7 @@ def head(lang, title, desc, url, en_url, ar_url, og_type, og_image, extra_meta, 
 <meta name="twitter:title" content="{esc(title)}">
 <meta name="twitter:description" content="{esc(desc)}">
 <meta name="twitter:image" content="{og_image}">
-{''.join(f'<script type="application/ld+json">{json.dumps(b, ensure_ascii=False)}</script>' + chr(10) for b in ld)}{pre}<link rel="stylesheet" href="/assets/site.css?v=4">
+{''.join(f'<script type="application/ld+json">{json.dumps(b, ensure_ascii=False)}</script>' + chr(10) for b in ld)}{pre}<link rel="stylesheet" href="/assets/site.css?v=5">
 </head>
 <body>
 """
@@ -264,6 +271,24 @@ def breadcrumb_ld(items):
                                 for k, (n, u) in enumerate(items)]}
 
 
+def check_schema(d, p, url):
+    """Fail the build if a hand-written schema drifts from the page."""
+    nodes = d.get("@graph", [d])
+    raw = json.dumps(d)
+    if "REPLACE" in raw: sys.exit(f"{p['src'].name}: schema still has a REPLACE placeholder")
+    for n in nodes:
+        if n.get("@type") == "BlogPosting":
+            if n.get("url") != url or n.get("headline") != p["h1"]:
+                sys.exit(f"{p['src'].name}: schema BlogPosting url/headline differs from page")
+        if n.get("@type") == "Person" and n.get("@id") != SITE + "/#ahmad-farah":
+            sys.exit(f"{p['src'].name}: Person @id must be {SITE}/#ahmad-farah")
+        if n.get("@type") == "FAQPage":
+            text = html.unescape(re.sub(r"<[^>]+>", "", p["body"]))
+            for q in n["mainEntity"]:
+                if f'{q["name"]} {q["acceptedAnswer"]["text"]}' not in text:
+                    sys.exit(f"{p['src'].name}: FAQ schema text not on page: {q['name']}")
+
+
 def build_post(p, pair):
     lang = p["lang"]; t = T[lang]
     url = SITE + p["slug"]
@@ -288,7 +313,11 @@ def build_post(p, pair):
         "<!--H1-->",
         f'<h1 id="post-h">{esc(p["h1"])}</h1>\n<p class="post-meta">{t["by"]} <a href="{t["home"]}about/">{t["author"]}</a>'
         f' · <time datetime="{p["date_published"]}">{human_date(p["date_published"], lang)}</time></p>')
-    page = head(lang, p["title_tag"], p["meta_description"], url, en_url, ar_url, "article", og_image, extra, [posting, bc])
+    ld = [posting, bc]
+    if p.get("schema"):  # hand-written JSON-LD replaces the generated BlogPosting + BreadcrumbList
+        ld = [json.loads((ROOT / p["schema"]).read_text(encoding="utf-8"))]
+        check_schema(ld[0], p, url)
+    page = head(lang, p["title_tag"], p["meta_description"], url, en_url, ar_url, "article", og_image, extra, ld)
     page += f"""{SH[lang]['skip']}
 {hdr}
 <main id="main">
@@ -317,9 +346,9 @@ def build_index(lang, posts):
     hdr, ftr = set_lang_links(SH[lang], lang, T[o]["blog"])
     hdr = mark_blog_current(hdr, lang)
     cards = "".join(
-        f'<li class="work post-card"><a href="{p["slug"]}"><span class="w-n label num">{k + 1:02d}</span>'
-        f'<span><time class="w-cat label" datetime="{p["date_published"]}">{human_date(p["date_published"], lang)}</time>'
-        f'<h2>{esc(p["h1"])}</h2><span class="excerpt">{text_inline(p["excerpt"], lang)}</span>'
+        f'<li class="work post-card"><a href="{p["slug"]}"><span class="w-n label num" aria-hidden="true">{k + 1:02d}</span> '
+        f'<span><time class="w-cat label" datetime="{p["date_published"]}">{human_date(p["date_published"], lang)}</time> '
+        f'<h2>{esc(p["h1"])}</h2> <span class="excerpt">{text_inline(p["excerpt"], lang)}</span>'
         f'<span class="sr"> {t["read"]}</span></span>{ARROW}</a></li>'
         for k, p in enumerate(posts))
     page = head(lang, t["index_title"], t["index_desc"], url, SITE + T["en"]["blog"], SITE + T["ar"]["blog"],

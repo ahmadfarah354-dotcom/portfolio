@@ -1,0 +1,123 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": "https://abufarah.com/ar/blog/why-is-my-website-not-showing-on-google/#article",
+      "mainEntityOfPage": {
+        "@id": "https://abufarah.com/ar/blog/why-is-my-website-not-showing-on-google/"
+      },
+      "url": "https://abufarah.com/ar/blog/why-is-my-website-not-showing-on-google/",
+      "headline": "لماذا لا يظهر موقعي في Google؟ وكيف أُظهره في النتائج",
+      "description": "موقعك لا يظهر في جوجل؟ اعرف خلال دقائق هل المشكلة في الاكتشاف أم أرشفة الموقع أم الترتيب، مع خطة من 5 خطوات وحل كل سبب.",
+      "inLanguage": "ar",
+      "image": [
+        "https://abufarah.com/img/blog/search-console-page-indexing-abufarah.webp",
+        "https://abufarah.com/img/blog/google-site-search-abufarah.webp"
+      ],
+      "datePublished": "2026-12-11",
+      "dateModified": "2026-12-11",
+      "author": {
+        "@id": "https://abufarah.com/#ahmad-farah"
+      },
+      "publisher": {
+        "@id": "https://abufarah.com/#ahmad-farah"
+      },
+      "about": [
+        {
+          "@type": "Thing",
+          "name": "Search engine indexing"
+        },
+        {
+          "@type": "SoftwareApplication",
+          "name": "Google Search Console",
+          "applicationCategory": "WebApplication"
+        }
+      ],
+      "citation": [
+        "https://support.google.com/webmasters/answer/7474347",
+        "https://developers.google.com/search/docs/fundamentals/get-on-google",
+        "https://developers.google.com/search/help/crawling-index-faq"
+      ]
+    },
+    {
+      "@type": "Person",
+      "@id": "https://abufarah.com/#ahmad-farah",
+      "name": "أحمد أبو فرح",
+      "alternateName": "Ahmad Abu Farah",
+      "url": "https://abufarah.com/ar/about/",
+      "jobTitle": "أخصائي SEO وGEO",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Amman",
+        "addressCountry": "JO"
+      },
+      "sameAs": [
+        "https://www.linkedin.com/in/ahmad-abu-farah-826202282"
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://abufarah.com/ar/blog/why-is-my-website-not-showing-on-google/#faq",
+      "inLanguage": "ar",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "كم يحتاج الموقع الجديد ليظهر في جوجل؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "من يوم أو يومين إلى بضعة أسابيع حسب Google، ولا يوجد موعد مضمون."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "هل خريطة الموقع تضمن الأرشفة؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "لا. هي تساعد Google على إيجاد صفحاتك فقط."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "ما الفرق بين الأرشفة والفهرسة؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "لا فرق. «الأرشفة» هي الكلمة الشائعة عربيًا لما تسميه Google «الفهرسة»."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "لماذا يظهر موقعي عند البحث باسمه فقط؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "لأنه مؤرشف لكنه لا يتصدر بعد. راجع السبب الثالث."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://abufarah.com/ar/blog/why-is-my-website-not-showing-on-google/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "الرئيسية",
+          "item": "https://abufarah.com/ar/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "المدونة",
+          "item": "https://abufarah.com/ar/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "لماذا لا يظهر موقعي في Google؟ وكيف أُظهره في النتائج",
+          "item": "https://abufarah.com/ar/blog/why-is-my-website-not-showing-on-google/"
+        }
+      ]
+    }
+  ]
+}

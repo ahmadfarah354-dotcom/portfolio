@@ -401,3 +401,7 @@ bdi{unicode-bidi:isolate}
 @media (max-width:760px){.nf .cols{grid-template-columns:1fr}}
 
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.post-img.wide{max-width:none}
+.post-img figcaption{margin-top:12px;font-size:14.5px;line-height:1.55;color:var(--dim)}
+.post-img figcaption a{color:var(--soft)}
+.post-body code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.9em;padding:.12em .4em;border:1px solid var(--line);border-radius:4px;background:rgba(255,255,255,.05);unicode-bidi:isolate}
