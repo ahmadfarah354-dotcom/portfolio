@@ -23,7 +23,6 @@ SITE = "https://abufarah.com"
 SHELL_SRC = {"en": "case-studies/bilingual-website-technical-seo/index.html",
              "ar": "ar/case-studies/bilingual-website-technical-seo/index.html"}
 ARROW = '<svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h17M14 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.4"/></svg>'
-FAVICON = "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20fill%3D%22%231b1b1b%22/%3E%3Ctext%20x%3D%2232%22%20y%3D%2242%22%20font-family%3D%22Arial%2CHelvetica%2Csans-serif%22%20font-size%3D%2226%22%20font-weight%3D%22700%22%20letter-spacing%3D%221%22%20fill%3D%22%23f3f3f1%22%20text-anchor%3D%22middle%22%3EAF%3C/text%3E%3C/svg%3E"
 
 T = {
     "en": dict(home="/", blog="/blog/", home_name="Home", blog_name="Blog", author="Ahmad Abu Farah",
@@ -224,7 +223,9 @@ def head(lang, title, desc, url, en_url, ar_url, og_type, og_image, extra_meta, 
 <link rel="alternate" hreflang="ar" href="{ar_url}">
 <link rel="alternate" hreflang="x-default" href="{en_url}">
 <meta name="theme-color" content="#1b1b1b">
-<link rel="icon" href="{FAVICON}">
+<link rel="icon" href="/favicon.png" type="image/png" sizes="512x512">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/favicon.png">
 <meta property="og:type" content="{og_type}">
 <meta property="og:url" content="{url}">
 <meta property="og:title" content="{esc(title)}">
