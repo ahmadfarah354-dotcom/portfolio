@@ -222,7 +222,7 @@ def head(lang, title, desc, url, en_url, ar_url, og_type, og_image, extra_meta, 
 <link rel="alternate" hreflang="en" href="{en_url}">
 <link rel="alternate" hreflang="ar" href="{ar_url}">
 <link rel="alternate" hreflang="x-default" href="{en_url}">
-<meta name="theme-color" content="#1b1b1b">
+<meta name="theme-color" content="#161615">
 <link rel="icon" href="/favicon.png" type="image/png" sizes="512x512">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="apple-touch-icon" href="/favicon.png">
