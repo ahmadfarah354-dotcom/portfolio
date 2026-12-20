@@ -7,7 +7,7 @@ title_tag: "Why Is My Website Not Showing Up on Google? How to Fix It"
 meta_description: "Website not showing up on Google? Find out in minutes if it's a discovery, indexing or ranking problem, and fix it with a simple 5-step plan."
 h1: "Why Is My Website Not Showing Up on Google? (And How to Fix It)"
 date_published: 2026-12-11
-date_modified: 2026-12-11
+date_modified: 2026-12-20
 author: Ahmad Abu Farah
 og_image: /img/blog/search-console-page-indexing-abufarah.webp
 excerpt: "Website not showing up on Google? Find out in minutes if it's a discovery, indexing or ranking problem, and fix it with a simple 5-step plan."
@@ -106,6 +106,8 @@ Then give it at least a week before you judge.
 ## The bottom line
 
 First, figure out where you're stuck: discovery, indexing, or ranking. Once you know that, the fix is usually clear.
+
+Finding where a site is stuck is the core of my [technical SEO services](/expertise/#technical-seo).
 
 Need help diagnosing your site? [Get in touch](/contact/) and I'll help you find where it's stuck.
 

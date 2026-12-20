@@ -7,7 +7,7 @@ title_tag: "Google Business Profile for Restaurants in Jordan: 2026 Guide"
 meta_description: "A practical guide for Amman restaurants: category, menu, photos, reviews and Google's new Ask button, with real results: +76% menu views, +17.7% directions."
 h1: "Google Business Profile for Restaurants in Jordan: A Practical Guide from Inside an Amman Restaurant"
 date_published: 2026-12-08
-date_modified: 2026-12-11
+date_modified: 2026-12-20
 author: Ahmad Abu Farah
 og_image: /img/blog/gbp-directions-restaurant-amman.webp
 excerpt: "What gets a restaurant in Amman seen on Google Maps, what changed in 2026, and real numbers from a restaurant I work in."
@@ -115,7 +115,7 @@ The biggest jump was in menu views, the area we worked on most. We focused on tw
 | Calls | 1,188 | +8.7% |
 | Total interactions | 2,252 | +20% |
 
-The growth wasn't a two-month fluke. In an earlier period, May–June 2026, direction requests rose 51.6% (667) and menu views 35.4% (195) compared with the same period in 2025. Details are in the [second case study](https://abufarah.com/case-studies/google-business-profile-local-business/).
+The growth wasn't a two-month fluke. In an earlier period, May–June 2026, direction requests rose 51.6% (667) and menu views 35.4% (195) compared with the same period in 2025.
 
 ![Google Business Profile performance for an Amman restaurant: 667 direction requests, up 51.6% in May–June 2026](/img/blog/gbp-directions-restaurant-amman.webp)
 
@@ -157,6 +157,8 @@ In the language most of your customers speak. Most Amman restaurants serve a mai
 ## Conclusion
 
 Your restaurant's Google profile isn't a one-time setup. The right basics, a structured and current menu, regular photos, a reply to every review and a website that feeds AI clear information: that is the whole plan.
+
+This is the work I do in [local SEO and Google Business Profile](/expertise/#local-seo).
 
 If you run a restaurant in Amman and want your profile reviewed, [get in touch](https://abufarah.com/contact/).
 
