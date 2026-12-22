@@ -384,6 +384,9 @@ bdi{unicode-bidi:isolate}
 :root[lang="ar"] .post-body h2{letter-spacing:0;line-height:1.55}
 .post-body h3{font:600 clamp(19px,1.5vw,22px)/1.4 var(--sans);margin:36px 0 10px}
 :root[lang="ar"] .post-body h3{line-height:1.7}
+.post-body h4{font:600 clamp(17px,1.25vw,18.5px)/1.5 var(--sans);margin:28px 0 8px}
+:root[lang="ar"] .post-body h4{line-height:1.8}
+.post-body h3+h4{margin-top:16px}
 .post-body p,.post-body li{font-size:clamp(17px,1.25vw,18.5px);color:var(--text)}
 .post-body p+p,.post-body ul+p,.post-body ol+p,.post-body p+ul,.post-body p+ol,.post-body figure+p,.post-body .post-table+p,.post-body p+.post-table{margin-top:18px}
 .post-body ul,.post-body ol{padding-inline-start:1.3em}
@@ -404,6 +407,7 @@ bdi{unicode-bidi:isolate}
 .post-table tbody th{font-weight:500}
 .post-table tbody tr:last-child>*{border-bottom:0}
 .post-table td{font-variant-numeric:tabular-nums;white-space:nowrap}
+.post-body .post-table td{white-space:normal}
 @media (max-width:560px){.post-table table{font-size:14.5px}.post-table th,.post-table td{padding:10px 10px}}
 .post-back{margin-top:clamp(48px,6vw,80px)}
 .related{margin-top:clamp(48px,6vw,88px);border-top:1px solid var(--line);padding-top:clamp(28px,3vw,40px)}
