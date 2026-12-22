@@ -11,6 +11,7 @@ date_modified: 2026-12-22
 author: Ahmad Abu Farah
 og_image: /img/blog/keyword-research-cover-en.webp
 excerpt: "Learn how to find keywords for your website in 5 steps with free tools, plus a real Keyword Planner example and tips for Arabic and English sites."
+schema: _blog/keyword-research.en.schema.json
 ---
 
 # How to Find Keywords for Your Website, in Arabic and English
@@ -122,6 +123,8 @@ Arabic also has a few traps of its own:
 - **Dialect:** a product can have different names in Amman, Riyadh and Cairo.
 
 Check all of these forms, then write with correct spelling. Don’t add mistakes on purpose, and don’t squeeze every version into the page.
+
+For a real case, see my [bilingual website case study](/case-studies/bilingual-website-technical-seo/), where I moved from broad keywords to specific, local ones.
 
 ## How to read Keyword Planner without being misled
 

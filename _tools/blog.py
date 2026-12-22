@@ -284,7 +284,7 @@ def check_schema(d, p, url):
         if n.get("@type") == "Person" and n.get("@id") != SITE + "/#ahmad-farah":
             sys.exit(f"{p['src'].name}: Person @id must be {SITE}/#ahmad-farah")
         if n.get("@type") == "FAQPage":
-            text = html.unescape(re.sub(r"<[^>]+>", "", p["body"]))
+            text = " ".join(html.unescape(re.sub(r"<[^>]+>", "", p["body"])).split())
             for q in n["mainEntity"]:
                 if f'{q["name"]} {q["acceptedAnswer"]["text"]}' not in text:
                     sys.exit(f"{p['src'].name}: FAQ schema text not on page: {q['name']}")

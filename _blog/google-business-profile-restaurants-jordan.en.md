@@ -108,7 +108,7 @@ These numbers measure what people did on the profile, not its position on Maps. 
 
 Open the Performance report once a month and log calls, direction requests and menu views. Compare them with the same period last year, not last month, because Ramadan, summer and Eid change restaurant traffic.
 
-Check the search terms in the report too. If most of them are your restaurant's name, people who don't know you aren't finding you yet.
+Check the search terms in the report too. If most of them are your restaurant's name, people who don't know you aren't finding you yet. To learn which words they use, read [how to find keywords](/blog/keyword-research/).
 
 ## Restaurant owners' questions, answered
 

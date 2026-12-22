@@ -75,7 +75,7 @@ Usually, it's a small mistake someone forgot to undo after launch:
 Being indexed and ranking on page one are two different things. These are the most common reasons you're stuck lower down:
 
 - **Your page doesn't match what people want.** Search your keyword and look at the top results. If they're all guides, a sales page won't get in. The reverse is also true.
-- **You use different words than your audience.** Open the Performance report in Search Console to see the searches people actually use to find you.
+- **You use different words than your audience.** Open the Performance report in Search Console to see the searches people actually use to find you. Then follow my guide on [how to find keywords for your website](/blog/keyword-research/).
 - **Your competitors are stronger, for now.** A site that's a few weeks old won't beat sites with years of content overnight. Start with specific questions the big sites ignore.
 - **Your business is local.** For searches like "dentist near me", Google shows a map first. That map depends on your Google Business Profile, not just your website. See my [Google Business Profile guide for restaurants in Jordan](/blog/google-business-profile-restaurants-jordan/) for how to set it up in practice.
 

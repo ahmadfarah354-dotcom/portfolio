@@ -1,0 +1,183 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": "https://abufarah.com/ar/blog/keyword-research/#article",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://abufarah.com/ar/blog/keyword-research/"
+      },
+      "url": "https://abufarah.com/ar/blog/keyword-research/",
+      "headline": "الكلمات المفتاحية: كيف تختار الكلمات التي تجلب زبائن لموقعك؟",
+      "description": "تعلّم البحث عن الكلمات المفتاحية في 5 خطوات بأدوات مجانية، مع مثال حقيقي من Keyword Planner وطريقة اختيار كلمات تجلب زبائن لموقعك.",
+      "inLanguage": "ar",
+      "image": [
+        "https://abufarah.com/img/blog/keyword-research-cover.webp",
+        "https://abufarah.com/img/blog/keyword-research-5-steps.webp",
+        "https://abufarah.com/img/blog/google-autocomplete-arabic.webp",
+        "https://abufarah.com/img/blog/keyword-planner-arabic-keywords.webp"
+      ],
+      "datePublished": "2026-12-22",
+      "dateModified": "2026-12-22",
+      "author": {
+        "@id": "https://abufarah.com/#ahmad-farah"
+      },
+      "publisher": {
+        "@id": "https://abufarah.com/#ahmad-farah"
+      },
+      "about": [
+        {
+          "@type": "Thing",
+          "name": "Keyword research"
+        },
+        {
+          "@type": "SoftwareApplication",
+          "name": "Google Keyword Planner",
+          "applicationCategory": "WebApplication"
+        }
+      ],
+      "citation": [
+        "https://support.google.com/google-ads/answer/7337243",
+        "https://support.google.com/google-ads/answer/3022575",
+        "https://developers.google.com/search/docs/fundamentals/seo-starter-guide",
+        "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide"
+      ]
+    },
+    {
+      "@type": "Person",
+      "@id": "https://abufarah.com/#ahmad-farah",
+      "name": "أحمد أبو فرح",
+      "alternateName": "Ahmad Abu Farah",
+      "url": "https://abufarah.com/ar/about/",
+      "jobTitle": "أخصائي SEO وGEO",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Amman",
+        "addressCountry": "JO"
+      },
+      "sameAs": [
+        "https://www.linkedin.com/in/ahmad-abu-farah-826202282"
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://abufarah.com/ar/blog/keyword-research/#faq",
+      "inLanguage": "ar",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "كيف أعرف الكلمات المفتاحية الأكثر بحثًا في مجالي؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "افتح Keyword Planner، واكتب خدمتك، وحدد بلدك، ثم رتّب النتائج حسب متوسط البحث الشهري. لا تأخذ أول كلمة مباشرة. اسأل: هل من يكتبها يريد ما أبيعه؟"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "هل أستخدم قائمة كلمات مفتاحية جاهزة؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "خذ منها أفكارًا فقط. القائمة الجاهزة لا تعرف بلدك ولا ما تبيعه، فافحص كل كلمة قبل استخدامها."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "هل أختار كلمة عليها بحث قليل؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "نعم، إذا كان من يبحث عنها قريبًا من الشراء. عشرة أشخاص يبحثون عن خدمتك في مدينتك قد يفيدونك أكثر من ألف يبحثون عن معلومة عامة."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "هل أستهدف الكلمات بالعربي أم بالإنجليزي؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "اكتب باللغة التي يبحث بها زبائنك. إذا كانوا يستخدمون اللغتين، فأنشئ صفحة لكل لغة، وابحث عن كلمات كل لغة وحدها. الترجمة الحرفية قد تعطيك كلمة لا يستخدمها أحد."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "هل أحتاج إلى أداة مدفوعة؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "ليس في البداية. الأدوات المجانية تكفي لاختيار أولى صفحاتك. الأداة المدفوعة تفيدك لاحقًا، حين تتابع كلمات كثيرة أو تحلل منافسين كثيرين."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "لماذا يظهر لي 10 – 100 بدل رقم دقيق؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "أعلنت Google في 2016 أن الحسابات ذات الإنفاق الإعلاني القليل قد ترى نطاقات بدل الأرقام المفصّلة. النطاق يكفيك لتقارن بين الكلمات وتختار."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "هل تشغيل إعلانات Google يرفع ترتيب موقعي؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "لا. تقول Google إن الإعلان لديها لا يؤثر في ظهور موقعك في نتائج البحث العادية."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "كم كلمة مفتاحية أضع في الصفحة؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "كلمة رئيسية واحدة، ومعها العبارات القريبة التي تأتي طبيعيًا في الشرح. لا يوجد عدد مطلوب ولا نسبة تكرار."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "هل أضع الكلمة المفتاحية في اسم الموقع أو الرابط؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "لا تغيّر اسم موقعك من أجلها. تقول Google إن الكلمات في اسم النطاق أو الرابط لا يكاد يكون لها تأثير وحدها. اجعل الرابط قصيرًا ومفهومًا، وهذا يكفي."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "متى تظهر النتيجة؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "تقول Google إن أثر بعض التغييرات يظهر خلال ساعات، وبعضها يحتاج إلى عدة أشهر. انتظر بضعة أسابيع، ثم راجع Search Console."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "هل ما زالت الكلمات المفتاحية مهمة مع الذكاء الاصطناعي؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "نعم، لكن لا تحتاج إلى كتابة كل صيغة ممكنة. تقول Google إن أنظمتها تفهم المرادفات والمعنى العام. البحث عن الكلمات يساعدك على فهم ما يريده الناس، ثم تجيبهم صفحة واحدة واضحة."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://abufarah.com/ar/blog/keyword-research/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "الرئيسية",
+          "item": "https://abufarah.com/ar/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "المدونة",
+          "item": "https://abufarah.com/ar/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "الكلمات المفتاحية: كيف تختار الكلمات التي تجلب زبائن لموقعك؟",
+          "item": "https://abufarah.com/ar/blog/keyword-research/"
+        }
+      ]
+    }
+  ]
+}
