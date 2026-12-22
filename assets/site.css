@@ -531,3 +531,47 @@ html.lb-open{overflow:hidden}
   .work>a:hover{padding-inline:0}
 }
 .facts dd{hyphens:auto;overflow-wrap:break-word}
+
+/* services page */
+.svc-cta{display:flex;flex-wrap:wrap;align-items:center;gap:20px 32px;margin-top:clamp(28px,3vw,44px)}
+.svc-stats{margin-top:clamp(40px,5vw,72px)}
+.svc-table td{white-space:normal}
+.svc-table table{table-layout:fixed}
+.svc-table th,.svc-table td{padding:18px 20px;line-height:1.6}
+.svc-table a{color:var(--heading);text-decoration:underline;text-decoration-color:var(--line-strong);text-underline-offset:5px}
+.svc-table a:hover{color:var(--accent);text-decoration-color:var(--accent)}
+.svc-table.nums{max-width:900px}
+.svc-note{margin-top:22px;max-width:44em;color:var(--soft)}
+.svc-note code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.9em;padding:.12em .4em;border:1px solid var(--line);border-radius:4px;background:var(--hover);unicode-bidi:isolate}
+.svc-h3{font:500 clamp(22px,2vw,28px)/1.4 var(--sans)}
+.svc-h3.gap{margin-top:clamp(56px,6vw,88px)}
+#results .shots{margin-top:32px}
+.svc-bio{max-width:36em;font-size:clamp(18px,1.4vw,21px)}
+.svc-fit{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px clamp(24px,3vw,48px);margin-top:clamp(32px,4vw,56px)}
+.svc-fit h3{font:500 20px/1.5 var(--sans)}
+.svc-fit ul{margin-top:14px;border-top:1px solid var(--line)}
+.svc-fit li{padding:13px 0;border-bottom:1px solid var(--line);font-size:16px}
+.svc-price{margin-top:clamp(40px,5vw,64px);padding:clamp(24px,3vw,40px);border:1px solid var(--line-strong);border-radius:8px}
+.svc-price h3{font:500 clamp(22px,2vw,28px)/1.4 var(--sans)}
+.svc-price p{margin-top:12px;max-width:44em;color:var(--soft)}
+.svc-faq{border-top:1px solid var(--line)}
+.svc-faq details{border-bottom:1px solid var(--line)}
+.svc-faq summary{display:flex;justify-content:space-between;align-items:center;gap:24px;min-height:44px;padding:22px 0;cursor:pointer;list-style:none}
+.svc-faq summary::-webkit-details-marker{display:none}
+.svc-faq summary::after{content:"+";font:300 28px/1 "Manrope",sans-serif;color:var(--muted)}
+.svc-faq details[open] summary::after{content:"\2212"}
+.svc-faq summary:hover h3{color:var(--accent)}
+.svc-faq h3{font:500 clamp(18px,1.5vw,22px)/1.5 var(--sans)}
+.svc-faq p{max-width:44em;padding-bottom:26px;color:var(--soft)}
+@media (max-width:700px){
+  .svc-cta .btn{width:100%}
+  .stats.svc-stats{grid-template-columns:1fr}
+  .svc-fit{grid-template-columns:1fr}
+  .svc-table:not(.nums) thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+  .svc-table:not(.nums) table,.svc-table:not(.nums) tbody,.svc-table:not(.nums) tr,.svc-table:not(.nums) th,.svc-table:not(.nums) td{display:block}
+  .svc-table:not(.nums) tr{padding:18px 16px;border-bottom:1px solid var(--line)}
+  .svc-table:not(.nums) tr:last-child{border-bottom:0}
+  .svc-table:not(.nums) th,.svc-table:not(.nums) td{padding:0;border:0}
+  .svc-table:not(.nums) td{margin-top:10px;color:var(--soft)}
+  .svc-table:not(.nums) td::before{content:attr(data-label);display:block;font-size:13px;color:var(--muted)}
+}
