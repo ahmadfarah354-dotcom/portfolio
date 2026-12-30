@@ -1,0 +1,138 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": "https://abufarah.com/blog/seo-cost-jordan/#article",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://abufarah.com/blog/seo-cost-jordan/"
+      },
+      "url": "https://abufarah.com/blog/seo-cost-jordan/",
+      "headline": "SEO and GEO Cost in Jordan: What Budget Do You Need to Be Found?",
+      "description": "How much do SEO and GEO cost in Jordan? Estimated monthly ranges in JOD for each service, what you pay for, and how to choose the right budget.",
+      "inLanguage": "en",
+      "image": [
+        "https://abufarah.com/img/blog/seo-cost-jordan-cover-en.webp"
+      ],
+      "datePublished": "2027-01-01T00:00:00+03:00",
+      "dateModified": "2027-01-01T00:00:00+03:00",
+      "author": {
+        "@type": "Person",
+        "@id": "https://abufarah.com/#ahmad-farah",
+        "name": "Ahmad Abu Farah",
+        "url": "https://abufarah.com/about/"
+      },
+      "publisher": {
+        "@id": "https://abufarah.com/#ahmad-farah"
+      },
+      "about": [
+        {
+          "@type": "Thing",
+          "name": "Search engine optimization",
+          "sameAs": "https://en.wikipedia.org/wiki/Search_engine_optimization"
+        },
+        {
+          "@type": "Thing",
+          "name": "Generative engine optimization"
+        },
+        {
+          "@type": "Country",
+          "name": "Jordan"
+        }
+      ],
+      "citation": [
+        "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide",
+        "https://developers.google.com/search/docs/fundamentals/do-i-need-seo",
+        "https://abufarah.com/case-studies/bilingual-website-technical-seo/",
+        "https://abufarah.com/case-studies/google-business-profile-restaurant-amman/"
+      ]
+    },
+    {
+      "@type": "Person",
+      "@id": "https://abufarah.com/#ahmad-farah",
+      "name": "Ahmad Abu Farah",
+      "url": "https://abufarah.com/about/",
+      "jobTitle": "SEO & GEO Specialist",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Amman",
+        "addressCountry": "JO"
+      },
+      "sameAs": [
+        "https://www.linkedin.com/in/ahmad-abu-farah-826202282"
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://abufarah.com/blog/seo-cost-jordan/#faq",
+      "inLanguage": "en",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How much does SEO cost per month in Jordan?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "As an estimate, 200 to 450 JOD for local SEO, 400 to 800 JOD for companies, and 600 to 1,000 JOD for online stores. The figure changes with the size of the site, the competition and the amount of work."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much does GEO cost in Jordan?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The estimated range is 250 to 600 JOD a month. As part of one strategy with SEO, the range is 600 to more than 1,200 JOD for both services."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the difference between SEO and GEO?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "SEO improves how your website appears in search results such as Google’s. GEO improves the chances that tools such as ChatGPT and Gemini mention your brand and quote your content. They share the same base: a healthy site with clear, trustworthy content."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "When will I see SEO results?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Technical fixes can show an effect within weeks. Content and local SEO usually take a few months, depending on the competition and the state of your site."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I start on my own before paying anyone?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Begin by choosing your keywords and updating your Google Business Profile. If your site doesn’t show up at all, follow these checks."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://abufarah.com/blog/seo-cost-jordan/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://abufarah.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://abufarah.com/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "SEO and GEO Cost in Jordan: What Budget Do You Need to Be Found?",
+          "item": "https://abufarah.com/blog/seo-cost-jordan/"
+        }
+      ]
+    }
+  ]
+}

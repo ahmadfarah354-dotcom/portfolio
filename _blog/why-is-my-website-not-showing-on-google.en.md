@@ -109,7 +109,7 @@ First, figure out where you're stuck: discovery, indexing, or ranking. Once you 
 
 Finding where a site is stuck is the core of my [technical SEO services](/expertise/#technical-seo).
 
-Need help diagnosing your site? [Get in touch](/contact/) and I'll help you find where it's stuck.
+Need help diagnosing your site? [Get in touch](/contact/) and I'll help you find where it's stuck. For prices, see my guide to [SEO cost in Jordan](/blog/seo-cost-jordan/).
 
 ## References
 

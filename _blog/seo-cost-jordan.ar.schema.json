@@ -1,0 +1,139 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": "https://abufarah.com/ar/blog/seo-cost-jordan/#article",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://abufarah.com/ar/blog/seo-cost-jordan/"
+      },
+      "url": "https://abufarah.com/ar/blog/seo-cost-jordan/",
+      "headline": "تكلفة السيو (SEO) وGEO في الأردن: كم تدفع في الشهر؟",
+      "description": "كم تكلفة السيو (SEO) وGEO في الأردن؟ أسعار تقديرية بالدينار لكل خدمة، وماذا تشمل الخدمة، وكيف تختار ميزانية تناسب شركتك.",
+      "inLanguage": "ar",
+      "image": [
+        "https://abufarah.com/img/blog/seo-cost-jordan-cover.webp"
+      ],
+      "datePublished": "2027-01-01T00:00:00+03:00",
+      "dateModified": "2027-01-01T00:00:00+03:00",
+      "author": {
+        "@type": "Person",
+        "@id": "https://abufarah.com/#ahmad-farah",
+        "name": "أحمد أبو فرح",
+        "url": "https://abufarah.com/ar/about/"
+      },
+      "publisher": {
+        "@id": "https://abufarah.com/#ahmad-farah"
+      },
+      "about": [
+        {
+          "@type": "Thing",
+          "name": "Search engine optimization",
+          "sameAs": "https://en.wikipedia.org/wiki/Search_engine_optimization"
+        },
+        {
+          "@type": "Thing",
+          "name": "Generative engine optimization"
+        },
+        {
+          "@type": "Country",
+          "name": "Jordan"
+        }
+      ],
+      "citation": [
+        "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide",
+        "https://developers.google.com/search/docs/fundamentals/do-i-need-seo",
+        "https://abufarah.com/ar/case-studies/bilingual-website-technical-seo/",
+        "https://abufarah.com/ar/case-studies/google-business-profile-restaurant-amman/"
+      ]
+    },
+    {
+      "@type": "Person",
+      "@id": "https://abufarah.com/#ahmad-farah",
+      "name": "أحمد أبو فرح",
+      "url": "https://abufarah.com/ar/about/",
+      "jobTitle": "أخصائي SEO وGEO",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Amman",
+        "addressCountry": "JO"
+      },
+      "sameAs": [
+        "https://www.linkedin.com/in/ahmad-abu-farah-826202282"
+      ],
+      "alternateName": "Ahmad Abu Farah"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://abufarah.com/ar/blog/seo-cost-jordan/#faq",
+      "inLanguage": "ar",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "كم تكلفة السيو في الأردن في الشهر؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "السيو المحلي من 200 إلى 450 دينارًا تقريبًا. والسيو للشركات من 400 إلى 800 دينار. وسيو المتاجر من 600 إلى 1,000 دينار. السعر يتغيّر حسب حجم الموقع وكمية العمل."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "كم تكلفة GEO في الأردن؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "من 250 إلى 600 دينار في الشهر تقريبًا. وإذا أخذته مع SEO، فالسعر للاثنين من 600 إلى أكثر من 1,200 دينار."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "ما الفرق بين SEO وGEO؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "SEO يساعدك على الظهور في نتائج Google. وGEO يساعدك على الظهور في إجابات أدوات مثل ChatGPT وGemini. والاثنان يحتاجان إلى موقع سليم تقنيًا ومحتوى واضح وموثوق."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "متى أرى نتائج السيو؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "إصلاح المشاكل التقنية قد يظهر أثره خلال أسابيع. أما المحتوى والسيو المحلي فيحتاجان عادة إلى بضعة أشهر، حسب قوة المنافسة."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "هل أستطيع أن أبدأ وحدي؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "نعم. ابدأ بخطوتين: اختر الكلمات المفتاحية، أي العبارات التي يكتبها زبائنك في Google، وحدّث ملفك التجاري على Google. وإذا كان موقعك لا يظهر أبدًا، فاتبع هذه الخطوات."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://abufarah.com/ar/blog/seo-cost-jordan/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "الرئيسية",
+          "item": "https://abufarah.com/ar/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "المدونة",
+          "item": "https://abufarah.com/ar/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "تكلفة السيو (SEO) وGEO في الأردن: كم تدفع في الشهر؟",
+          "item": "https://abufarah.com/ar/blog/seo-cost-jordan/"
+        }
+      ]
+    }
+  ]
+}

@@ -221,7 +221,7 @@ Open your customer messages now, copy ten phrases and check them in the tool. Yo
 
 If your pages don’t appear on Google at all, start here: [Why is my website not showing up on Google?](/blog/why-is-my-website-not-showing-on-google/) If you run a restaurant, read the [Google Maps guide for restaurants in Jordan](/blog/google-business-profile-restaurants-jordan/).
 
-Want to know which keywords are worth starting with? [Send me your website](/contact/) and tell me what you sell and where. You can also see [the SEO services I offer](/expertise/).
+Want to know which keywords are worth starting with? [Send me your website](/contact/) and tell me what you sell and where. You can also see [the SEO services I offer](/expertise/) and [what SEO costs in Jordan](/blog/seo-cost-jordan/).
 
 ## References
 
