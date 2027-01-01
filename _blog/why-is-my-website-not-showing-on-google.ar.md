@@ -45,7 +45,7 @@ schema: _blog/why-is-my-website-not-showing-on-google.ar.schema.json
 
 ![تقرير فهرسة الصفحات في Google Search Console لموقع abufarah.com يظهر فيه 22 صفحة مفهرسة و0 صفحات غير مفهرسة](/img/blog/search-console-page-indexing-abufarah.webp)
 
-*تقرير «فهرسة الصفحات» في Search Console لموقع abufarah.com: 22 صفحة مفهرسة، ولا صفحات مستبعدة. لمثال أوسع على قراءة Search Console، شاهد [دراسة حالة السيو التقني لموقع ثنائي اللغة](/ar/case-studies/bilingual-website-technical-seo/).*
+*تقرير «فهرسة الصفحات» في Search Console لموقع abufarah.com: 22 صفحة مفهرسة، ولا صفحات مستبعدة. لمثال أوسع على قراءة Search Console، شاهد [دراسة حالة SEO التقني لموقع ثنائي اللغة](/ar/case-studies/bilingual-website-technical-seo/).*
 
 ## السبب الأول: Google لم يكتشف موقعك بعد
 
@@ -111,9 +111,9 @@ schema: _blog/why-is-my-website-not-showing-on-google.ar.schema.json
 
 اعرف أولًا أين تقف: اكتشاف، أم أرشفة، أم ترتيب. بعدها يصبح الحل واضحًا.
 
-معرفة أين يتعثّر الموقع هي جوهر [خدمات السيو التقني](/ar/expertise/#technical-seo) التي أقدّمها.
+معرفة أين يتعثّر الموقع هي جوهر [خدمات SEO التقني](/ar/expertise/#technical-seo) التي أقدّمها.
 
-تحتاج مساعدة في تشخيص موقعك؟ [تواصل معي](/ar/contact/) وسأساعدك في معرفة أين تقف المشكلة. وإن أردت أن تعرف الأسعار أولًا، فاقرأ [دليل تكلفة السيو في الأردن](/ar/blog/seo-cost-jordan/).
+تحتاج مساعدة في تشخيص موقعك؟ [تواصل معي](/ar/contact/) وسأساعدك في معرفة أين تقف المشكلة. وإن أردت أن تعرف الأسعار أولًا، فاقرأ [دليل تكلفة SEO في الأردن](/ar/blog/seo-cost-jordan/).
 
 ## المراجع
 

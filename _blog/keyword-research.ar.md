@@ -217,7 +217,7 @@ schema: _blog/keyword-research.ar.schema.json
 
 وإن كانت صفحاتك لا تظهر في Google أصلًا، فابدأ من هنا: [لماذا لا يظهر موقعي في Google؟](/ar/blog/why-is-my-website-not-showing-on-google/) وإن كان نشاطك مطعمًا، فاقرأ [دليل الملف التجاري للمطاعم](/ar/blog/google-business-profile-restaurants-jordan/).
 
-تريد أن تعرف الكلمات التي تستحق أن تبدأ بها؟ [أرسل لي رابط موقعك](/ar/contact/) واكتب لي ماذا تبيع وأين. ويمكنك أن تطّلع أولًا على [خدمات السيو](/ar/expertise/) التي أقدمها، وعلى [تكلفة السيو في الأردن](/ar/blog/seo-cost-jordan/).
+تريد أن تعرف الكلمات التي تستحق أن تبدأ بها؟ [أرسل لي رابط موقعك](/ar/contact/) واكتب لي ماذا تبيع وأين. ويمكنك أن تطّلع أولًا على [خدمات SEO](/ar/expertise/) التي أقدمها، وعلى [تكلفة SEO في الأردن](/ar/blog/seo-cost-jordan/).
 
 ## المراجع
 
