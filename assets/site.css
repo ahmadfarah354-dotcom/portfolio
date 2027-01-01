@@ -1,6 +1,8 @@
 /* abufarah.com — monochrome editorial theme. One shared stylesheet for every page. */
 @font-face{font-family:"Manrope";font-style:normal;font-weight:200 800;font-display:swap;src:url(/fonts/manrope-latin-var.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
 @font-face{font-family:"Vazirmatn";font-style:normal;font-weight:100 900;font-display:swap;src:url(/fonts/vazirmatn-arabic-var.woff2) format("woff2");unicode-range:U+0600-06FF,U+0750-077F,U+0870-08FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FEFC}
+/* only the letters of the language link, so English pages do not download the full Arabic font */
+@font-face{font-family:"Vazirmatn Link";font-style:normal;font-weight:500;font-display:swap;src:url(/fonts/vazirmatn-link.woff2) format("woff2");unicode-range:U+0600-06FF}
 
 :root{
   /* colour system: every colour on the site comes from these tokens */
@@ -93,7 +95,7 @@ bdi{unicode-bidi:isolate}
 .nav>ul>li>a:hover::after,.nav>ul>li>a[aria-current="page"]::after{transform:scaleX(1)}
 .lang{display:flex;align-items:center;font:500 13px/1 var(--sans);letter-spacing:.04em;text-decoration:none;color:var(--heading);padding-inline-start:clamp(18px,2.4vw,36px);margin-inline-start:clamp(18px,2.4vw,36px);border-inline-start:1px solid var(--line-strong);white-space:nowrap}
 .lang:hover{color:var(--accent);text-decoration:underline;text-underline-offset:6px}
-.lang[lang="ar"]{font:500 15px/1 "Vazirmatn",sans-serif;letter-spacing:0}
+.lang[lang="ar"]{font:500 15px/1 "Vazirmatn Link","Vazirmatn",sans-serif;letter-spacing:0}
 .menu-btn{display:none;align-items:center;gap:10px;background:none;border:0;color:var(--heading);font:500 13px/1 var(--sans);text-transform:uppercase;padding:12px 0;cursor:pointer;margin-inline-start:20px}
 :root[lang="ar"] .menu-btn{letter-spacing:0;font-size:15px}
 .menu-btn i{position:relative;width:22px;height:1px;background:currentColor;transition:background .2s}
@@ -148,10 +150,12 @@ bdi{unicode-bidi:isolate}
 [dir="rtl"] .cta-box:hover .arrow{transform:scaleX(-1) translateX(4px)}
 @media (prefers-reduced-motion:no-preference){
   .hero-copy>*{animation:rise .9s var(--ease) both}
+  .hero-copy>h1{animation-name:lift}  /* visible from the first frame */
   .hero-copy>:nth-child(2){animation-delay:.08s}.hero-copy>:nth-child(3){animation-delay:.16s}
   .hero-photo img{animation:fade 1.2s var(--ease) both}
 }
 @keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@keyframes lift{from{transform:translateY(14px)}to{transform:none}}
 @keyframes fade{from{opacity:0}to{opacity:1}}
 @media (max-width:860px){
   .hero .wrap{grid-template-columns:1fr;min-height:0}

@@ -8,6 +8,8 @@ Output:  blog/index.html, ar/blog/index.html and one page per post at the
 Usage (from the repo root):  python3 _tools/blog.py
 Add a post: drop two .md files in _blog/ (one per language, same <slug>),
 put images in img/blog/, run the script, then add the URLs to sitemap.xml.
+For fast pages add name.avif next to each name.webp, and name-800.avif (800px
+wide) for images wider than 900px; the script links them when they exist.
 
 The header, nav, contact block, footer and menu script are copied from an
 existing case study page, so the blog always matches the rest of the site.
@@ -70,6 +72,18 @@ def img_size(src):
     if p.suffix == ".webp":
         return webp_size(p)
     raise ValueError(f"add a size reader for {src}")
+
+
+def avif(src, img, w):
+    """Wrap img in <picture> when lighter copies exist: name.avif (full size) and, where it is smaller, name-800.avif."""
+    base = src.rsplit(".", 1)[0]
+    if not (ROOT / (base.lstrip("/") + ".avif")).exists():
+        return img
+    if (ROOT / (base.lstrip("/") + "-800.avif")).exists():
+        srcset = f'srcset="{base}-800.avif 800w, {base}.avif {w}w" sizes="(max-width: 800px) calc(100vw - 40px), 736px"'
+    else:
+        srcset = f'srcset="{base}.avif"'
+    return f'<picture><source type="image/avif" {srcset}>{img}</picture>'
 
 
 # ---------- markdown ----------
@@ -136,7 +150,11 @@ def md_to_html(md, lang):
             if j < len(lines) and re.fullmatch(r"\*[^*\s].*[^*\s]\*", lines[j].strip()):
                 cap = f"<figcaption>{inline(lines[j].strip()[1:-1], lang)}</figcaption>"; i = j + 1
             cls = "post-img wide" if w > h else "post-img"
-            out.append(f'<figure class="{cls}"><img src="{esc(src)}" alt="{esc(alt)}" width="{w}" height="{h}" loading="lazy" decoding="async">{cap}</figure>')
+            # an image above the first heading is on screen at once: load it first, the rest when scrolled to
+            top = not any(x.startswith(("<h2", "<figure")) for x in out)
+            load = 'fetchpriority="high"' if top else 'loading="lazy" decoding="async"'
+            img = f'<img src="{esc(src)}" alt="{esc(alt)}" width="{w}" height="{h}" {load}>'
+            out.append(f'<figure class="{cls}">{avif(src, img, w)}{cap}</figure>')
             continue
         if st.startswith("|"):
             flush(); rows = []
@@ -191,7 +209,7 @@ def shell(lang):
         contact=grab(r'<section class="contact".*?</section>'),
         footer=grab(r'<footer class="foot">.*?</footer>'),
         script=grab(r"<script>\n\(function\(\)\{var b=.*?</script>"),
-        gtag=grab(r"<!-- Google tag \(gtag\.js\) -->.*?</script>\n<script>.*?</script>"),
+        gtag=grab(r"<!-- Google tag \(gtag\.js\) -->.*?</script>"),
     )
 
 
@@ -237,7 +255,7 @@ def head(lang, title, desc, url, en_url, ar_url, og_type, og_image, extra_meta, 
 <meta name="twitter:title" content="{esc(title)}">
 <meta name="twitter:description" content="{esc(desc)}">
 <meta name="twitter:image" content="{og_image}">
-{''.join(f'<script type="application/ld+json">{json.dumps(b, ensure_ascii=False)}</script>' + chr(10) for b in ld)}{pre}<link rel="stylesheet" href="/assets/site.css?v=13">\n<script src="/assets/site.js?v=4" defer></script>
+{''.join(f'<script type="application/ld+json">{json.dumps(b, ensure_ascii=False)}</script>' + chr(10) for b in ld)}{pre}<link rel="stylesheet" href="/assets/site.css?v=14">\n<script src="/assets/site.js?v=5" defer></script>
 </head>
 <body>
 """

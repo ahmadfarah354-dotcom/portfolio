@@ -19,7 +19,7 @@
 
   function open(img, trigger) {
     opener = trigger;
-    big.src = img.currentSrc || img.src;
+    big.src = img.src; // the full-size original, not the lighter copy shown on the page
     big.alt = img.alt;
     dlg.setAttribute('aria-label', img.alt);
     dlg.showModal();
@@ -49,8 +49,9 @@
     } else {
       trigger = document.createElement('button');
       trigger.type = 'button';
-      img.parentNode.insertBefore(trigger, img);
-      trigger.appendChild(img);
+      var box = img.closest('picture') || img;
+      box.parentNode.insertBefore(trigger, box);
+      trigger.appendChild(box);
     }
     trigger.classList.add('zoom');
     trigger.setAttribute('aria-haspopup', 'dialog');
