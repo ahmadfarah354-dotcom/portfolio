@@ -36,14 +36,13 @@ T = {
                table_label="Table", fonts=["/fonts/manrope-latin-var.woff2"]),
     "ar": dict(home="/ar/", blog="/ar/blog/", home_name="الرئيسية", blog_name="المدونة", author="أحمد أبو فرح",
                by="بقلم", crumbs="مسار التنقل", locale="ar_JO", alt_locale="en_US",
-               index_title="مدونة السيو: السيو المحلي والتقني والظهور في الذكاء الاصطناعي | أحمد أبو فرح",
-               index_desc="مقالات سيو عملية من عمّان: ملف Google التجاري، السيو التقني للمواقع ثنائية اللغة، والظهور في نتائج الذكاء الاصطناعي.",
-               index_lead="مقالات سيو عملية من عمّان: ملف Google التجاري، السيو التقني للمواقع ثنائية اللغة، والظهور في نتائج الذكاء الاصطناعي.",
+               index_title="مدونة SEO: المحلي والتقني والظهور في الذكاء الاصطناعي | أحمد أبو فرح",
+               index_desc="مقالات SEO عملية من عمّان: ملف Google التجاري، SEO التقني للمواقع ثنائية اللغة، والظهور في نتائج الذكاء الاصطناعي.",
+               index_lead="مقالات SEO عملية من عمّان: ملف Google التجاري، SEO التقني للمواقع ثنائية اللغة، والظهور في نتائج الذكاء الاصطناعي.",
                index_label="المقالات", read="اقرأ المقال", back="كل المقالات",
                months=["يناير", "فبراير", "مارس", "أبريل", "مايو", "يونيو", "يوليو", "أغسطس",
                        "سبتمبر", "أكتوبر", "نوفمبر", "ديسمبر"], fmt="{d} {m} {y}",
-               table_label="جدول", fonts=["/fonts/manrope-latin-var.woff2", "/fonts/plex-arabic-400.woff2",
-                                           "/fonts/plex-arabic-500.woff2"]),
+               table_label="جدول", fonts=["/fonts/manrope-latin-var.woff2", "/fonts/vazirmatn-arabic-var.woff2"]),
 }
 OTHER = {"en": "ar", "ar": "en"}
 esc = lambda s: html.escape(s, quote=True)
@@ -238,7 +237,7 @@ def head(lang, title, desc, url, en_url, ar_url, og_type, og_image, extra_meta, 
 <meta name="twitter:title" content="{esc(title)}">
 <meta name="twitter:description" content="{esc(desc)}">
 <meta name="twitter:image" content="{og_image}">
-{''.join(f'<script type="application/ld+json">{json.dumps(b, ensure_ascii=False)}</script>' + chr(10) for b in ld)}{pre}<link rel="stylesheet" href="/assets/site.css?v=6">\n<script src="/assets/site.js?v=1" defer></script>
+{''.join(f'<script type="application/ld+json">{json.dumps(b, ensure_ascii=False)}</script>' + chr(10) for b in ld)}{pre}<link rel="stylesheet" href="/assets/site.css?v=9">\n<script src="/assets/site.js?v=1" defer></script>
 </head>
 <body>
 """
