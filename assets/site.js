@@ -58,6 +58,27 @@
   });
 })();
 
+/* article contents list: open beside the text on wide screens, collapsed on small ones; marks the current section */
+(function () {
+  var toc = document.querySelector('.toc');
+  if (!toc) return;
+  var wide = matchMedia('(min-width:1380px)');
+  function fit() { toc.open = wide.matches; }
+  fit();
+  wide.addEventListener('change', fit);
+  if (!('IntersectionObserver' in window)) return;
+  var links = {};
+  toc.querySelectorAll('a').forEach(function (a) { links[a.hash.slice(1)] = a; });
+  var io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (e) {
+      if (!e.isIntersecting) return;
+      for (var id in links) links[id].removeAttribute('aria-current');
+      links[e.target.id].setAttribute('aria-current', 'location');
+    });
+  }, { rootMargin: '-15% 0px -70% 0px' });
+  for (var id in links) io.observe(document.getElementById(id));
+})();
+
 /* Services mega menu: hover (mouse), the arrow button (keyboard, touch), Esc and outside click close it. */
 (function () {
   var li = document.querySelector('.has-mega');
