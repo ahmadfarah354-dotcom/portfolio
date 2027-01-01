@@ -33,7 +33,7 @@ T = {
                index_label="Articles", read="Read the article", back="All articles",
                months=["January", "February", "March", "April", "May", "June", "July", "August",
                        "September", "October", "November", "December"], fmt="{d} {m} {y}",
-               table_label="Table", fonts=["/fonts/manrope-latin-var.woff2"]),
+               table_label="Table", toc="In this article", fonts=["/fonts/manrope-latin-var.woff2"]),
     "ar": dict(home="/ar/", blog="/ar/blog/", home_name="الرئيسية", blog_name="المدونة", author="أحمد أبو فرح",
                by="بقلم", crumbs="مسار التنقل", locale="ar_JO", alt_locale="en_US",
                index_title="مدونة SEO: المحلي والتقني والظهور في الذكاء الاصطناعي | أحمد أبو فرح",
@@ -42,7 +42,7 @@ T = {
                index_label="المقالات", read="اقرأ المقال", back="كل المقالات",
                months=["يناير", "فبراير", "مارس", "أبريل", "مايو", "يونيو", "يوليو", "أغسطس",
                        "سبتمبر", "أكتوبر", "نوفمبر", "ديسمبر"], fmt="{d} {m} {y}",
-               table_label="جدول", fonts=["/fonts/manrope-latin-var.woff2", "/fonts/vazirmatn-arabic-var.woff2"]),
+               table_label="جدول", toc="في هذا المقال", fonts=["/fonts/manrope-latin-var.woff2", "/fonts/vazirmatn-arabic-var.woff2"]),
 }
 OTHER = {"en": "ar", "ar": "en"}
 esc = lambda s: html.escape(s, quote=True)
@@ -146,7 +146,7 @@ def md_to_html(md, lang):
             t = ['<div class="post-table" role="region" tabindex="0" aria-label="' + esc(head[0]) + '"><table>',
                  "<thead><tr>" + "".join(f'<th scope="col">{inline(c, lang)}</th>' for c in head) + "</tr></thead><tbody>"]
             for r in body:
-                t.append("<tr>" + "".join((f'<th scope="row">{inline(c, lang)}</th>' if k == 0 else f"<td>{inline(c, lang)}</td>") for k, c in enumerate(r)) + "</tr>")
+                t.append("<tr>" + "".join((f'<th scope="row">{inline(c, lang)}</th>' if k == 0 else ('<td class="pos">' if re.fullmatch(r"\+[\d.]+%", c) else "<td>") + f"{inline(c, lang)}</td>") for k, c in enumerate(r)) + "</tr>")
             t.append("</tbody></table></div>")
             out.append("".join(t)); continue
         if re.match(r"^[-*]\s+", st) or re.match(r"^\d+\.\s+", st):
@@ -221,7 +221,7 @@ def head(lang, title, desc, url, en_url, ar_url, og_type, og_image, extra_meta, 
 <link rel="alternate" hreflang="en" href="{en_url}">
 <link rel="alternate" hreflang="ar" href="{ar_url}">
 <link rel="alternate" hreflang="x-default" href="{en_url}">
-<meta name="theme-color" content="#161615">
+<meta name="theme-color" content="#1A1917">
 <link rel="icon" href="/favicon.png" type="image/png" sizes="512x512">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="apple-touch-icon" href="/favicon.png">
@@ -237,7 +237,7 @@ def head(lang, title, desc, url, en_url, ar_url, og_type, og_image, extra_meta, 
 <meta name="twitter:title" content="{esc(title)}">
 <meta name="twitter:description" content="{esc(desc)}">
 <meta name="twitter:image" content="{og_image}">
-{''.join(f'<script type="application/ld+json">{json.dumps(b, ensure_ascii=False)}</script>' + chr(10) for b in ld)}{pre}<link rel="stylesheet" href="/assets/site.css?v=9">\n<script src="/assets/site.js?v=1" defer></script>
+{''.join(f'<script type="application/ld+json">{json.dumps(b, ensure_ascii=False)}</script>' + chr(10) for b in ld)}{pre}<link rel="stylesheet" href="/assets/site.css?v=12">\n<script src="/assets/site.js?v=3" defer></script>
 </head>
 <body>
 """
@@ -289,6 +289,19 @@ def check_schema(d, p, url):
                     sys.exit(f"{p['src'].name}: FAQ schema text not on page: {q['name']}")
 
 
+def add_toc(body, lang):
+    """Number the H2s (id="s1"...) and list them in a collapsible table of contents."""
+    heads = []
+
+    def mark(m):
+        heads.append(re.sub(r"</?a[^>]*>", "", m.group(1)))
+        return f'<h2 id="s{len(heads)}">{m.group(1)}</h2>'
+    body = re.sub(r"<h2>(.*?)</h2>", mark, body)
+    if len(heads) < 3: return body, ""
+    li = "".join(f'<li><a href="#s{k + 1}">{h}</a></li>' for k, h in enumerate(heads))
+    return body, f'<details class="toc"><summary>{T[lang]["toc"]}</summary><ol>{li}</ol></details>\n'
+
+
 def build_post(p, pair):
     lang = p["lang"]; t = T[lang]
     url = SITE + p["slug"]
@@ -312,7 +325,8 @@ def build_post(p, pair):
     body = p["body"].replace(
         "<!--H1-->",
         f'<h1 id="post-h">{esc(p["h1"])}</h1>\n<p class="post-meta">{t["by"]} <a href="{t["home"]}about/">{t["author"]}</a>'
-        f' · <time datetime="{p["date_published"]}">{human_date(p["date_published"], lang)}</time></p>')
+        f' · <time datetime="{p["date_published"]}">{human_date(p["date_published"], lang)}</time></p>\n<!--TOC-->')
+    body, toc = add_toc(body, lang)
     ld = [posting, bc]
     if p.get("schema"):  # hand-written JSON-LD replaces the generated BlogPosting + BreadcrumbList
         ld = [json.loads((ROOT / p["schema"]).read_text(encoding="utf-8"))]
@@ -324,7 +338,7 @@ def build_post(p, pair):
 <div class="wrap">
 <article class="post page" aria-labelledby="post-h">{crumbs_html(lang, [(t['home_name'], t['home']), (t['blog_name'], t['blog']), (crumb_name, None)])}
 <div class="post-body">
-{body}
+{body.replace("<!--TOC-->", toc.strip())}
 </div>
 <p class="post-back"><a class="link" href="{t['blog']}">{t['back']}{ARROW}</a></p>
 </article>
